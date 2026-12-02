@@ -33,6 +33,7 @@ class Ticket:
     escalation_level: int = 0           # 0 — эскалаций не было
     assignee: str | None = None
     language: str = "ru"
+    customer_id: str = ""               # покупатель; пустая строка — покупатель неизвестен
 
 
 @dataclass(frozen=True)
