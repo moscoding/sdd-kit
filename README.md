@@ -39,10 +39,13 @@ git -C ../sdd-kit pull
 | --- | --- | --- | --- |
 | `merge/` | 5. От спеки к коду | Слияние дублей по готовой спеке | `python3 ../sdd-kit/merge/checks/check_merge.py` |
 | `escalation/` | 6. Фреймворки и свой процесс | Эскалация по SLA | `python3 ../sdd-kit/escalation/checks/check_escalation.py` |
+| `board/` | 6. Фреймворки и свой процесс | Задача из Linear до приёмки | `python3 ../sdd-kit/board/checks/check_board.py` |
+| `adr/` | 8. Постоянный контекст | Решения helpdesk в ADR | `python3 ../sdd-kit/adr/checks/check_adr.py` |
 | `legacy-sale/` | 9. Старый код и переписывание | Правило SALE в старом модуле | `python3 ../sdd-kit/legacy-sale/checks/check_legacy_sale.py` |
-| `refunds/` | 11. Итоговый проект | Возвраты по политике магазина | `python3 ../sdd-kit/refunds/checks/check_refunds.py` |
+| `harness/` | 11. Харнес замысла для команды | Харнес helpdesk в отдельный репозиторий | `python3 ../sdd-kit/harness/checks/check_harness.py` |
+| `refunds/` | 12. Итоговый проект | Возвраты по политике магазина | `python3 ../sdd-kit/refunds/checks/check_refunds.py` |
 
-Проверка прогоняет сценарии брифа и печатает, какие прошли. Ожидаемые значения она не показывает. Когда
+Проверка прогоняет сценарии брифа или читает файлы, которые оставил агент, и печатает, какие пункты прошли. Ожидаемые значения она не показывает. Когда
 пройдены все сценарии, она печатает код практики — его вводят в уроке.
 
 Все данные синтетические.
