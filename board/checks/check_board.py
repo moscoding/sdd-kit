@@ -104,7 +104,7 @@ def _():
     return len(env["archived"]) >= 1 and not active and all((path / "proposal.md").is_file() for path in env["archived"])
 
 
-@criterion("B3", "в папке изменения лежит файл связи с задачей", "linear.yaml в папке изменения: строки issue с номером задачи и url со ссылкой на неё в linear.app.")
+@criterion("B3", "в папке изменения лежит файл связи с задачей", "если вы работаете локально и не прошёл только B3, локальная часть готова. Для работы с Linear проверьте в linear.yaml номер своей задачи в issue и ссылку на неё в url.")
 def _():
     for folder in env["archived"]:
         path = folder / "linear.yaml"
