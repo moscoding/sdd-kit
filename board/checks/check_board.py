@@ -1,4 +1,4 @@
-"""Приёмка задания «Задача из Linear до приёмки» (модуль 6 курса «Разработка по спекам»).
+"""Практика 7. Приёмка автозакрытия тикета (модуль 6 курса «Разработка по спекам»).
 
 Запуск из корня вашего проекта helpdesk:
 
@@ -23,7 +23,7 @@ KIT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(KIT / "kitlib"))
 from check import Check, Result, Stop  # noqa: E402
 
-check = Check("Приёмка задания «Задача из Linear до приёмки»")
+check = Check("Практика 7. Приёмка автозакрытия тикета")
 env = {}
 MSK = timezone(timedelta(hours=3))
 WEEK = timedelta(days=7)
